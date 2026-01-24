@@ -313,114 +313,157 @@
         <section id="projects" class="py-20 bg-black/20">
             <div class="container mx-auto px-6">
                 <h2 class="text-4xl font-bold text-center mb-12 gradient-text section-title">Projects & Research</h2>
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <!-- Project Cards -->
-                    <div class="project-card glassmorphic rounded-lg overflow-hidden">
-                        <div class="relative group">
-                           <img src="image 19.png" alt="Project 1" class="w-full h-48 object-contain">
-                           <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/50 to-blue-500/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-2xl font-bold mb-2">OnlyFoods</h3>
-                            <p class="text-gray-400 mb-4">a self-order kiosk system designed to reduce food waste while enhancing customer satisfaction</p>
-                            <div class="flex gap-2 mb-4">
-                                <span class="tag">Laravel</span><span class="tag">mySQL</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span>
+                
+                <!-- Filter Buttons -->
+                <div class="flex justify-center gap-4 mb-12 flex-wrap">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="software">Software Development</button>
+                    <button class="filter-btn" data-filter="ai">Artificial Intelligence</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-container">
+                <!-- Software Development Section -->
+                <div class="mb-16 category-section" data-category="software">
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Immunify -->
+                        <div class="project-card glassmorphic rounded-lg overflow-hidden" data-project="software">
+                            <div class="relative group">
+                               <img src="https://media.istockphoto.com/id/2185805651/id/foto/jarum-suntik-pegangan-tangan-dimasukkan-ke-dalam-botol-vaksin.webp?a=1&b=1&s=612x612&w=0&k=20&c=YpWepKf1JatjhK6uhX-HPI2co1yNKlVH5qE_NCpAUFk=" alt="Project 2" class="w-full h-48 object-cover">
+                               <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/50 to-blue-500/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             </div>
-                            <div class="flex gap-4">
-                               <a href="https://drive.google.com/file/d/11_hlnPTrEzOIIiI0QNb1QReLrUlJ8z0T/view?usp=sharing" target="_blank" class="btn-link">UI Design <i class="fas fa-external-link-alt"></i></a>
-                               <a href="https://github.com/StrykerBot/WebProgAOL" target="_blank" class="btn-link">Code <i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card glassmorphic rounded-lg overflow-hidden">
-                        <div class="relative group">
-                           <img src="https://media.istockphoto.com/id/2185805651/id/foto/jarum-suntik-pegangan-tangan-dimasukkan-ke-dalam-botol-vaksin.webp?a=1&b=1&s=612x612&w=0&k=20&c=YpWepKf1JatjhK6uhX-HPI2co1yNKlVH5qE_NCpAUFk=" alt="Project 2" class="w-full h-48 object-cover">
-                           <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/50 to-blue-500/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-2xl font-bold mb-2">Immunify</h3>
-                            <p class="text-gray-400 mb-4">a mobile application designed to help parents track and manage vaccination schedules for newborn babies</p>
-                            <div class="flex gap-2 mb-4">
-                                <span class="tag">React Native</span><span class="tag">Firebase</span>
-                            </div>
-                             <div class="flex gap-4">
-                               <a href="https://www.figma.com/file/SCTrzLooCwdRIBe3cxoLYQ/Immunify?t=CMUHMaqa1MRExe5C-0" target="_blank" class="btn-link">UI Design <i class="fas fa-external-link-alt"></i></a>
-                               <a href="https://drive.google.com/file/d/17qN4UzKshOj-QPaHX_5s33OicKNgiIR9/view?usp=sharing" target="_blank" class="btn-link">Report <i class="fas fa-external-link-alt"></i></a>
-                               <a href="https://github.com/Eralf/Immunify" target="_blank" class="btn-link">Code <i class="fab fa-github"></i></a>
+                            <div class="p-6">
+                                <h3 class="text-2xl font-bold mb-2">Immunify</h3>
+                                <p class="text-gray-400 mb-4">a mobile application designed to help parents track and manage vaccination schedules for newborn babies</p>
+                                <div class="flex gap-2 mb-4">
+                                    <span class="tag">React Native</span><span class="tag">Firebase</span>
+                                </div>
+                                 <div class="flex gap-4">
+                                   <a href="https://www.figma.com/file/SCTrzLooCwdRIBe3cxoLYQ/Immunify?t=CMUHMaqa1MRExe5C-0" target="_blank" class="btn-link">UI Design <i class="fas fa-external-link-alt"></i></a>
+                                   <a href="https://drive.google.com/file/d/17qN4UzKshOj-QPaHX_5s33OicKNgiIR9/view?usp=sharing" target="_blank" class="btn-link">Report <i class="fas fa-external-link-alt"></i></a>
+                                   <a href="https://github.com/Eralf/Immunify" target="_blank" class="btn-link">Code <i class="fab fa-github"></i></a>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="project-card glassmorphic rounded-lg overflow-hidden">
-                        <div class="relative group">
-                           <img src="https://images.unsplash.com/photo-1604480132736-44c188fe4d20?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8bWVudGFsJTIwaGVhbHRofGVufDB8fDB8fHww" alt="Project 3" class="w-full h-48 object-cover">
-                            <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/50 to-blue-500/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-2xl font-bold mb-2">Sanity-LLM: Enhancing Mental Health Chatbots with Retrieval-Augmented Generation (RAG)</h3>
-                            <p class="text-gray-400 mb-4">a research-driven RAG-based mental health chatbot published at ICIMCIS 2025, proposing an improved architecture that boosts answer correctness and factual grounding compared to naïve RAG baselines</p>
-                            <div class="flex gap-2 mb-4">
-                                <span class="tag">Python</span><span class="tag">LLM</span><span class="tag">Advanced RAG</span>
+
+                        <!-- OnlyFoods -->
+                        <div class="project-card glassmorphic rounded-lg overflow-hidden" data-project="software">
+                            <div class="relative group">
+                               <img src="image 19.png" alt="Project 1" class="w-full h-48 object-contain">
+                               <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/50 to-blue-500/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             </div>
-                             <div class="flex gap-4">
-                               <a href="https://drive.google.com/file/d/1QhlXUoy37HGs7PMjYgDbrXZoVtth3tNP/view?usp=sharing" target="_blank" class="btn-link">Paper <i class="fas fa-external-link-alt"></i></a>
-                               <a href="https://github.com/DominickAlbert/Sanity-LLM" target="_blank" class="btn-link">Code <i class="fab fa-github"></i></a>
+                            <div class="p-6">
+                                <h3 class="text-2xl font-bold mb-2">OnlyFoods</h3>
+                                <p class="text-gray-400 mb-4">a self-order kiosk system designed to reduce food waste while enhancing customer satisfaction</p>
+                                <div class="flex gap-2 mb-4">
+                                    <span class="tag">Laravel</span><span class="tag">mySQL</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span>
+                                </div>
+                                <div class="flex gap-4">
+                                   <a href="https://drive.google.com/file/d/11_hlnPTrEzOIIiI0QNb1QReLrUlJ8z0T/view?usp=sharing" target="_blank" class="btn-link">UI Design <i class="fas fa-external-link-alt"></i></a>
+                                   <a href="https://github.com/StrykerBot/WebProgAOL" target="_blank" class="btn-link">Code <i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Sea of Ftars -->
+                        <div class="project-card glassmorphic rounded-lg overflow-hidden" data-project="software">
+                            <div class="relative group">
+                               <img src="SEA OF FTARS.png" alt="Project 3" class="w-full h-48 object-contain">
+                                <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/50 to-blue-500/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-2xl font-bold mb-2">Sea of Ftars</h3>
+                                <p class="text-gray-400 mb-4">a game fandom website created to provide fans with centralized access to game information, character details, storyline summaries, and media content</p>
+                                <div class="flex gap-2 mb-4">
+                                    <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Javascript</span><span class="tag">Figma</span>
+                                </div>
+                                 <div class="flex gap-4">
+                                   <a href="https://www.figma.com/design/exOGohiRFpAH3d0GM0ZH1u/Final-project-Lab-HCI?t=SlnCzZRo6R1d4j2P-0" class="btn-link" target="_blank">UI Design <i class="fas fa-external-link-alt"></i></a>
+                                   <a href="https://github.com/Jefrychristiawan/SeaOfFtars" target="_blank" class="btn-link">Code <i class="fab fa-github"></i></a>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <!-- Project Cards -->
-                    <div class="project-card glassmorphic rounded-lg overflow-hidden">
-                        <div class="relative group">
-                           <img src="https://media.istockphoto.com/id/1347254197/id/foto/penipuan-sms-pesan-teks-atau-konsep-phishing.webp?a=1&b=1&s=612x612&w=0&k=20&c=te9wlyo-v3Yxjh2k9hVnN-RqnvrL7GCsJtzJwKOUawM=" alt="Project 1" class="w-full h-48 object-cover">
-                           <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/50 to-blue-500/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-2xl font-bold mb-2">Classifying Fraud in Indonesia Short Message Service (SMS) Using Machine Learning & Deep Learning</h3>
-                            <p class="text-gray-400 mb-4">A research focused on improving SMS classification in Indonesia, where fraudulent messages pose a major risk to users using multiple models</p>
-                            <div class="flex gap-2 mb-4">
-                                <span class="tag">Python</span><span class="tag">BERT</span><span class="tag">Machine Learning</span><span class="tag">Deep Learning</span>
+
+                <!-- Artificial Intelligence Section -->
+                <div class="category-section" data-category="ai">
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Sanity-LLM -->
+                        <div class="project-card glassmorphic rounded-lg overflow-hidden" data-project="ai">
+                            <div class="relative group">
+                               <img src="https://images.unsplash.com/photo-1604480132736-44c188fe4d20?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8bWVudGFsJTIwaGVhbHRofGVufDB8fDB8fHww" alt="Project 1" class="w-full h-48 object-cover">
+                                <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/50 to-blue-500/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                             </div>
-                            <div class="flex gap-4">
-                               <a href="https://ieeexplore.ieee.org/abstract/document/10956456" target="_blank" class="btn-link">Paper <i class="fas fa-external-link-alt"></i></a>
-                               <a href="https://github.com/Jefrychristiawan/SMSFraud" target="_blank" class="btn-link">Code <i class="fab fa-github"></i></a>
+                            <div class="p-6">
+                                <h3 class="text-2xl font-bold mb-2">Sanity-LLM: Enhancing Mental Health Chatbots with Retrieval-Augmented Generation (RAG)</h3>
+                                <p class="text-gray-400 mb-4">a research-driven RAG-based mental health chatbot published at ICIMCIS 2025, proposing an improved architecture that boosts answer correctness and factual grounding compared to naïve RAG baselines</p>
+                                <div class="flex gap-2 mb-4">
+                                    <span class="tag">Python</span><span class="tag">LLM</span><span class="tag">Advanced RAG</span>
+                                </div>
+                                 <div class="flex gap-4">
+                                   <a href="https://drive.google.com/file/d/1QhlXUoy37HGs7PMjYgDbrXZoVtth3tNP/view?usp=sharing" target="_blank" class="btn-link">Paper <i class="fas fa-external-link-alt"></i></a>
+                                   <a href="https://github.com/DominickAlbert/Sanity-LLM" target="_blank" class="btn-link">Code <i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Classifying Fraud in SMS -->
+                        <div class="project-card glassmorphic rounded-lg overflow-hidden" data-project="ai">
+                            <div class="relative group">
+                               <img src="https://media.istockphoto.com/id/1347254197/id/foto/penipuan-sms-pesan-teks-atau-konsep-phishing.webp?a=1&b=1&s=612x612&w=0&k=20&c=te9wlyo-v3Yxjh2k9hVnN-RqnvrL7GCsJtzJwKOUawM=" alt="Project 2" class="w-full h-48 object-cover">
+                               <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/50 to-blue-500/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-2xl font-bold mb-2">Classifying Fraud in Indonesia Short Message Service (SMS) Using Machine Learning & Deep Learning</h3>
+                                <p class="text-gray-400 mb-4">A research focused on improving SMS classification in Indonesia, where fraudulent messages pose a major risk to users using multiple models</p>
+                                <div class="flex gap-2 mb-4">
+                                    <span class="tag">Python</span><span class="tag">BERT</span><span class="tag">Machine Learning</span><span class="tag">Deep Learning</span>
+                                </div>
+                                <div class="flex gap-4">
+                                   <a href="https://ieeexplore.ieee.org/abstract/document/10956456" target="_blank" class="btn-link">Paper <i class="fas fa-external-link-alt"></i></a>
+                                   <a href="https://github.com/Jefrychristiawan/SMSFraud" target="_blank" class="btn-link">Code <i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Plant Leaf Recognition -->
+                        <div class="project-card glassmorphic rounded-lg overflow-hidden" data-project="ai">
+                            <div class="relative group">
+                               <img src="https://images.unsplash.com/photo-1562741664-d64447c64d4e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzl8fGxlYXZlcyUyMHR5cGV8ZW58MHx8MHx8fDA%3D" alt="Project 3" class="w-full h-48 object-cover">
+                               <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/50 to-blue-500/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-2xl font-bold mb-2">Exploring Machine Learning Classifiers in Classifying Shape and Texture Features of Plant Leaf</h3>
+                                <p class="text-gray-400 mb-4">Research project applying machine learning to identify plant species using shape and texture features of leaf images, aiming to support more accurate and scalable plant recognition.</p>
+                                <div class="flex gap-2 mb-4">
+                                    <span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Feature Extraction</span>
+                                </div>
+                                 <div class="flex gap-4">
+                                   <a href="https://drive.google.com/file/d/1jKxnqwMHcnUayFDnKa78bHdXtD2YnM2M/view?usp=sharing" class="btn-link" target="_blank">Paper <i class="fas fa-external-link-alt"></i></a>
+                                   <a href="https://github.com/Jefrychristiawan/leaf-recognition" class="btn-link" target="_blank">Code <i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Trash Classification -->
+                        <div class="project-card glassmorphic rounded-lg overflow-hidden" data-project="ai">
+                            <div class="relative group">
+                               <img src="trash.png" alt="Project 3" class="w-full h-48 object-cover">
+                               <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/50 to-blue-500/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="text-2xl font-bold mb-2">Garbage Classification Utilizing Resnet</h3>
+                                <p class="text-gray-400 mb-4">Research project applying Resnet algorithms to conduct waste classification, utilizing shape and texture analysis to enhance the efficiency and accuracy of sustainable recycling systems.</p>
+                                <div class="flex gap-2 mb-4">
+                                    <span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Computer Vision</span>
+                                </div>
+                                 <div class="flex gap-4">
+                                   <a href="https://drive.google.com/file/d/183WXivPyTh2Z2BZE6ZQZra_UZDQFPW11/view?usp=sharing" class="btn-link" target="_blank">Report <i class="fas fa-external-link-alt"></i></a>
+                                   <a href="https://github.com/DominickAlbert/ComputerVision" class="btn-link" target="_blank">Code <i class="fab fa-github"></i></a>
+                                </div>
                             </div>
                         </div>
                     </div>
-                    <div class="project-card glassmorphic rounded-lg overflow-hidden">
-                        <div class="relative group">
-                           <img src="https://images.unsplash.com/photo-1562741664-d64447c64d4e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzl8fGxlYXZlcyUyMHR5cGV8ZW58MHx8MHx8fDA%3D" alt="Project 2" class="w-full h-48 object-cover">
-                           <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/50 to-blue-500/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-2xl font-bold mb-2">Exploring Machine Learning Classifiers in Classifying Shape and Texture Features of Plant Leaf</h3>
-                            <p class="text-gray-400 mb-4">Research project applying machine learning to identify plant species using shape and texture features of leaf images, aiming to support more accurate and scalable plant recognition.</p>
-                            <div class="flex gap-2 mb-4">
-                                <span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Feature Extraction</span>
-                            </div>
-                             <div class="flex gap-4">
-                               <a href="https://drive.google.com/file/d/1jKxnqwMHcnUayFDnKa78bHdXtD2YnM2M/view?usp=sharing" class="btn-link" target="_blank">Paper <i class="fas fa-external-link-alt"></i></a>
-                               <a href="https://github.com/Jefrychristiawan/leaf-recognition" class="btn-link" target="_blank">Code <i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card glassmorphic rounded-lg overflow-hidden">
-                        <div class="relative group">
-                           <img src="SEA OF FTARS.png" alt="Project 3" class="w-full h-48 object-contain">
-                            <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/50 to-blue-500/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-2xl font-bold mb-2">Sea of Ftars</h3>
-                            <p class="text-gray-400 mb-4">a game fandom website created to provide fans with centralized access to game information, character details, storyline summaries, and media content</p>
-                            <div class="flex gap-2 mb-4">
-                                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Javascript</span><span class="tag">Figma</span>
-                            </div>
-                             <div class="flex gap-4">
-                               <a href="https://www.figma.com/design/exOGohiRFpAH3d0GM0ZH1u/Final-project-Lab-HCI?t=SlnCzZRo6R1d4j2P-0" class="btn-link" target="_blank">UI Design <i class="fas fa-external-link-alt"></i></a>
-                               <a href="https://github.com/Jefrychristiawan/SeaOfFtars" target="_blank" class="btn-link">Code <i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
+                </div>
                 </div>
             </div>
         </section>
@@ -764,8 +807,39 @@
             .btn-link:hover { text-shadow: 0 0 5px var(--accent); }
             .nav-link .underline-anim { position: absolute; bottom: -5px; left: 0; width: 100%; height: 2px; background-color: var(--accent); transform: scaleX(0); transition: transform 0.3s ease-in-out; transform-origin: right; }
             .nav-link:hover .underline-anim { transform: scaleX(1); transform-origin: left; }
+            .filter-btn { background-color: rgba(0, 210, 255, 0.1); color: var(--primary); border: 1px solid var(--primary); padding: 10px 20px; border-radius: 5px; cursor: pointer; transition: all 0.3s ease; font-weight: 500; }
+            .filter-btn:hover { background-color: rgba(0, 210, 255, 0.2); box-shadow: 0 0 10px var(--primary); }
+            .filter-btn.active { background-color: var(--primary); color: black; box-shadow: 0 0 20px var(--primary); }
+            .category-section { animation: fadeIn 0.5s ease-in; }
+            @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         `;
         document.head.appendChild(styleSheet);
+        
+        // Filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const categorySections = document.querySelectorAll('.category-section');
+        
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => b.classList.remove('active'));
+                
+                // Add active class to clicked button
+                btn.classList.add('active');
+                
+                const filterValue = btn.getAttribute('data-filter');
+                
+                // Show or hide category sections
+                categorySections.forEach(section => {
+                    if (filterValue === 'all') {
+                        section.style.display = 'block';
+                    } else {
+                        const category = section.getAttribute('data-category');
+                        section.style.display = category === filterValue ? 'block' : 'none';
+                    }
+                });
+            });
+        });
         
     </script>
 </body>
